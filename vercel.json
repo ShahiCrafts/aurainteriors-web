@@ -12,7 +12,7 @@
     {
       "src": "/(.*)",
       "headers": {
-        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://res.cloudinary.com https://*.amazonaws.com https://api.dicebear.com https://upload.wikimedia.org https://cdn.brandfetch.io https://developer.apple.com https://khaltibyime.khalti.com https://img.favpng.com; connect-src 'self' https://api.aurainteriors.live wss://api.aurainteriors.live https://res.cloudinary.com https://*.amazonaws.com; media-src 'self' blob: https://res.cloudinary.com https://*.amazonaws.com; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' https://*.esewa.com.np",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.aurainteriors.live wss://api.aurainteriors.live https://aurainteriors-server-rz47.onrender.com wss://aurainteriors-server-rz47.onrender.com; frame-src 'self' https://www.google.com https://maps.google.com https://www.openstreetmap.org; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
         "Permissions-Policy": "camera=(self), microphone=(), geolocation=(), payment=()",
         "X-Frame-Options": "DENY",
         "X-Content-Type-Options": "nosniff",
